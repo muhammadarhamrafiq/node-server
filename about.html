@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>About — Minimal Site</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/">MinimalSite</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="about">About</a>
+        <a href="contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card">
+      <h1>About MinimalSite</h1>
+      <p class="lead">We believe simplicity is a feature. This template gives you a lightweight, accessible base to build from.</p>
+      <p>Use semantic HTML, keep styles minimal, and focus on content. Copy, adapt, or extend as needed.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> MinimalSite</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

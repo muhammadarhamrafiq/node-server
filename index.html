@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Home — Minimal Site</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <meta name="description" content="Sleek minimal example site — home">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/">MinimalSite</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="about">About</a>
+        <a href="contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main">
+    <h1 class="title">A clean, minimal HTML template</h1>
+    <p class="lead">Fast, accessible, and distraction-free — a small starting point for your project.</p>
+    <p>
+      <a class="btn" href="about">Learn more</a>
+      <a class="btn ghost" href="contact">Get in touch</a>
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> MinimalSite — Built with simplicity.</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
